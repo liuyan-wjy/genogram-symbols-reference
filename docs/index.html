@@ -20,6 +20,18 @@
     th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--border); font-size: 0.94rem; }
     th { background: #f1f5f9; color: var(--ink); font-weight: 700; }
     tr:last-child td { border-bottom: none; }
+    td:first-child { width: 96px; }
+    td:nth-child(2) { color: var(--ink); font-weight: 600; }
+    td svg { display: block; fill: none; stroke: currentColor; stroke-width: 2; }
+    .links { list-style: none; padding: 0; }
+    .links a { display: inline-block; padding: 10px 0; }
+    @media (max-width: 480px) {
+      main { padding: 20px 12px 48px; }
+      .hero { padding: 18px; }
+      h1 { font-size: 1.6rem; }
+      th, td { padding: 10px 8px; }
+      td:first-child { width: 84px; }
+    }
     .pill { display:inline-block; background:#fff7ed; color:#9a3412; border:1px solid #fed7aa; padding:2px 8px; border-radius:999px; font-size:0.78rem; font-weight:600; }
   </style>
 </head>
@@ -31,33 +43,71 @@
       <p>A concise clinical and student reference covering person shapes, partnership timelines, child lines, emotional dynamics, and health-pattern markers. Draw a 3-generation diagram locally in your browser with zero sign-up at <a href="https://genogrammaker.app/">Genogram Maker</a>, or browse the full illustrated legend and quiz on <a href="https://genogrammaker.app/genogram-symbols">Genogram Symbols</a>.</p>
     </section>
 
-    <h2>1. People &amp; Vital Status</h2>
+    <p>There is no single official set of genogram symbols. This list follows the conventions popularized by Monica McGoldrick; textbooks differ on details such as adoption and pregnancy loss, so use your course or agency key when you have one.</p>
+
+    <h2>1. People &amp; Health Markers</h2>
     <table>
-      <thead><tr><th>Symbol</th><th>Visual Form</th><th>Clinical Meaning</th></tr></thead>
+      <thead><tr><th>Symbol</th><th>Name</th><th>Meaning</th></tr></thead>
       <tbody>
-        <tr><td>Male</td><td>Square</td><td>Male individual; age centered inside shape, birth/death years below.</td></tr>
-        <tr><td>Female</td><td>Circle</td><td>Female individual; age centered inside shape, birth/death years below.</td></tr>
-        <tr><td>Unknown / Other</td><td>Diamond / Marker</td><td>Unknown sex or non-binary/other gender marker.</td></tr>
-        <tr><td>Index Person</td><td>Double Outline</td><td>Primary client or focus individual of the assessment.</td></tr>
-        <tr><td>Deceased</td><td>Diagonal X</td><td>X through the shape with approximate or exact year of death.</td></tr>
-        <tr><td>Pregnancy &amp; Loss</td><td>Triangle / Small Circle</td><td>Current pregnancy or miscarriage/stillbirth marker.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="26" y="10" width="20" height="20"/></svg></td><td>Male</td><td>Male family member; age sits inside shape, birth/death years below.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><circle cx="36" cy="20" r="11"/></svg></td><td>Female</td><td>Female family member; age sits inside shape, birth/death years below.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M36 7l13 13-13 13-13-13z"/></svg></td><td>Unknown / Other</td><td>Unknown sex or non-binary/other gender designation.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="22" y="6" width="28" height="28"/><rect x="26" y="10" width="20" height="20"/></svg></td><td>Index Person</td><td>Primary client or focus individual of the family genogram.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="26" y="10" width="20" height="20"/><path d="M26 10l20 20M46 10L26 30"/></svg></td><td>Deceased</td><td>Diagonal X drawn across the shape with year of death recorded.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M36 9l12 21H24z"/></svg></td><td>Pregnancy</td><td>Current pregnancy attached to couple union line.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><circle cx="36" cy="20" r="5" fill="currentColor"/></svg></td><td>Pregnancy Loss</td><td>Small filled circle for a pregnancy loss; textbooks vary on this symbol.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="26" y="10" width="20" height="20"/><path d="M26 20h10v10H26z" fill="currentColor"/></svg></td><td>Health / Condition Marker</td><td>Up to four color-coded medical or behavioral tags per individual.</td></tr>
       </tbody>
     </table>
 
-    <h2>2. Partnerships, Children &amp; Emotional Lines</h2>
+    <h2>2. Partnerships</h2>
     <table>
-      <thead><tr><th>Category</th><th>Line Style</th><th>Meaning</th></tr></thead>
+      <thead><tr><th>Symbol</th><th>Name</th><th>Meaning</th></tr></thead>
       <tbody>
-        <tr><td>Unions</td><td>Solid / Dashed / Slashes</td><td>Married (solid), cohabiting (dashed), separated (/), divorced (//) with years.</td></tr>
-        <tr><td>Children</td><td>Solid / Dashed / Dotted / V</td><td>Biological (solid), adopted (dashed), foster (dotted), fraternal (V) &amp; identical twins (barred V).</td></tr>
-        <tr><td>Close / Fused</td><td>Double / Triple Parallel</td><td>Supportive close tie (2 lines) or fused/enmeshed boundary (3 lines).</td></tr>
-        <tr><td>Distant / Cut Off</td><td>Dashed / Broken Bars</td><td>Minimal distant contact or complete estrangement (cut off).</td></tr>
-        <tr><td>Conflict / Abuse</td><td>Zigzag / Jagged Arrow</td><td>Hostile/conflicted dynamic or interpersonal abuse indicator.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="5" y="6" width="14" height="14"/><circle cx="60" cy="13" r="7"/><path d="M12 20v12h48V20"/></svg></td><td>Married</td><td>Solid horizontal bracket connecting partners with marriage year.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="5" y="6" width="14" height="14"/><circle cx="60" cy="13" r="7"/><path d="M12 20v12h48V20" stroke-dasharray="5 4"/></svg></td><td>Living Together / Cohabiting</td><td>Dashed horizontal bracket for unmarried cohabiting partners.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="5" y="6" width="14" height="14"/><circle cx="60" cy="13" r="7"/><path d="M12 20v12h48V20" stroke-dasharray="1 4" stroke-linecap="round"/></svg></td><td>Engaged</td><td>Dotted or marked union bracket for engaged partners.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="5" y="6" width="14" height="14"/><circle cx="60" cy="13" r="7"/><path d="M12 20v12h48V20"/><path d="M33 38l6-12"/></svg></td><td>Separated</td><td>Single diagonal slash through union line with year.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="5" y="6" width="14" height="14"/><circle cx="60" cy="13" r="7"/><path d="M12 20v12h48V20"/><path d="M30 38l6-12M36 38l6-12"/></svg></td><td>Divorced</td><td>Double diagonal slash through union line with divorce year.</td></tr>
       </tbody>
     </table>
 
-    <h2>3. Companion Free Guides, Examples &amp; Templates</h2>
+    <h2>3. Children &amp; Twins</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Name</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M14 6h44"/><path d="M36 6v14"/><rect x="29" y="20" width="14" height="14"/></svg></td><td>Biological Child</td><td>Solid vertical drop line ordered oldest (left) to youngest (right).</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M14 6h44"/><path d="M36 6v14" stroke-dasharray="5 4"/><rect x="29" y="20" width="14" height="14"/></svg></td><td>Adopted Child</td><td>Dashed vertical line connecting parents to adopted child.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M14 6h44"/><path d="M36 6v14" stroke-dasharray="1 4" stroke-linecap="round"/><rect x="29" y="20" width="14" height="14"/></svg></td><td>Foster / Kinship Child</td><td>Dotted drop line marking foster or kinship care placement.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M14 5h44M36 5L22 22M36 5l14 17"/><rect x="15" y="22" width="14" height="14"/><circle cx="50" cy="29" r="7"/></svg></td><td>Fraternal Twins</td><td>Two angled lines converging at the parent union line.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><path d="M14 5h44M36 5L22 22M36 5l14 17M28 15h16"/><rect x="15" y="22" width="14" height="14"/><rect x="43" y="22" width="14" height="14"/></svg></td><td>Identical Twins</td><td>Converging V branches linked by a horizontal bar.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Emotional Relationship Lines</h2>
+    <table>
+      <thead><tr><th>Symbol</th><th>Name</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="3" y="13" width="14" height="14"/><circle cx="62" cy="20" r="7"/><path d="M17 17.5h38M17 22.5h38"/></svg></td><td>Close</td><td>Strong, supportive emotional bond between two family members.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="3" y="13" width="14" height="14"/><circle cx="62" cy="20" r="7"/><path d="M17 15.5h39M17 20h38M17 24.5h39"/></svg></td><td>Fused / Enmeshed</td><td>Over-involved or enmeshed emotional relationship.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="3" y="13" width="14" height="14"/><circle cx="62" cy="20" r="7"/><path d="M19 20h34" stroke-dasharray="1 4" stroke-linecap="round"/></svg></td><td>Distant</td><td>Dotted line for limited or emotionally distant contact.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="3" y="13" width="14" height="14"/><circle cx="62" cy="20" r="7"/><path d="M17 20l4-6 6 12 6-12 6 12 6-12 6 12 4-6"/></svg></td><td>Conflict / Hostile</td><td>Frequent arguments, tension, or hostile interactions.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="3" y="13" width="14" height="14"/><circle cx="62" cy="20" r="7"/><path d="M17 20h15M40 20h15M32 13v14M40 13v14"/></svg></td><td>Cut Off / Estranged</td><td>Estrangement or complete break in contact.</td></tr>
+        <tr><td><svg viewBox="0 0 72 40" width="72" height="40" aria-hidden="true" focusable="false"><rect x="3" y="13" width="14" height="14"/><circle cx="62" cy="20" r="7"/><path d="M17 20l4-6 6 12 6-12 6 12 4-6h5"/><path d="M47 15.5l8 4.5-8 4.5z" fill="currentColor"/></svg></td><td>Abuse</td><td>Zigzag with an arrow toward the person harmed; physical, emotional, or other interpersonal abuse.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. Placement Rules for Three Generations</h2>
     <ul>
+      <li>Put each generation on its own row, with the oldest at the top.</li>
+      <li>List children from oldest on the left to youngest on the right.</li>
+      <li>Write the age inside the shape, and the name and birth year beneath it.</li>
+      <li>Mark one index person: the one the genogram is about.</li>
+      <li>Add a key whenever you use color, because colors have no fixed meaning.</li>
+    </ul>
+
+    <h2>6. Companion Free Guides, Examples &amp; Templates</h2>
+    <ul class="links">
       <li><a href="https://genogrammaker.app/what-is-a-genogram">What Is a Genogram?</a> — See one family unpacked across four visual layers.</li>
       <li><a href="https://genogrammaker.app/how-to-make-a-genogram">How to Make a Genogram (7 Steps)</a> — Illustrated walkthrough plus 20 relative interview questions.</li>
       <li><a href="https://genogrammaker.app/genogram-examples">9 Editable Family Genogram Examples</a> — Blended, medical, social work, kinship care, twins, and grief cases.</li>

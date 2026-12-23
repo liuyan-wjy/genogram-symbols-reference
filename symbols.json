@@ -1,6 +1,6 @@
 {
   "standard": "McGoldrick-Gerson Genogram Conventions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "reference_url": "https://genogrammaker.app/genogram-symbols",
   "interactive_editor": "https://genogrammaker.app/",
@@ -11,7 +11,7 @@
     { "id": "index_person", "category": "person", "name": "Index Person", "shape": "double_border", "meaning": "Primary client or focus individual of the family genogram." },
     { "id": "deceased", "category": "person", "name": "Deceased", "shape": "cross_x", "meaning": "Diagonal X drawn across the shape with year of death recorded." },
     { "id": "pregnancy", "category": "person", "name": "Pregnancy", "shape": "triangle", "meaning": "Current pregnancy attached to couple union line." },
-    { "id": "pregnancy_loss", "category": "person", "name": "Pregnancy Loss", "shape": "small_filled_circle_or_cross", "meaning": "Miscarriage, stillbirth, or pregnancy termination notation." },
+    { "id": "pregnancy_loss", "category": "person", "name": "Pregnancy Loss", "shape": "small_filled_circle", "meaning": "Small filled circle for a pregnancy loss; textbooks vary on this symbol." },
     { "id": "married", "category": "union", "name": "Married", "shape": "solid_bracket", "meaning": "Solid horizontal bracket connecting partners with marriage year." },
     { "id": "living_together", "category": "union", "name": "Living Together / Cohabiting", "shape": "dashed_bracket", "meaning": "Dashed horizontal bracket for unmarried cohabiting partners." },
     { "id": "engaged", "category": "union", "name": "Engaged", "shape": "dotted_bracket", "meaning": "Dotted or marked union bracket for engaged partners." },
@@ -24,10 +24,10 @@
     { "id": "identical_twins", "category": "child", "name": "Identical Twins", "shape": "barred_v", "meaning": "Converging V branches linked by a horizontal bar." },
     { "id": "close", "category": "emotional", "name": "Close", "shape": "double_parallel_line", "meaning": "Strong, supportive emotional bond between two family members." },
     { "id": "fused", "category": "emotional", "name": "Fused / Enmeshed", "shape": "triple_parallel_line", "meaning": "Over-involved or enmeshed emotional relationship." },
-    { "id": "distant", "category": "emotional", "name": "Distant", "shape": "dashed_emotional_line", "meaning": "Limited or emotionally distant contact." },
+    { "id": "distant", "category": "emotional", "name": "Distant", "shape": "dotted_emotional_line", "meaning": "Dotted line for limited or emotionally distant contact." },
     { "id": "conflict", "category": "emotional", "name": "Conflict / Hostile", "shape": "zigzag_line", "meaning": "Frequent arguments, tension, or hostile interactions." },
     { "id": "cut_off", "category": "emotional", "name": "Cut Off / Estranged", "shape": "broken_bar_line", "meaning": "Estrangement or complete break in contact." },
-    { "id": "abuse", "category": "emotional", "name": "Abuse", "shape": "jagged_marked_line", "meaning": "Physical, emotional, or other interpersonal abuse marker." },
+    { "id": "abuse", "category": "emotional", "name": "Abuse", "shape": "zigzag_arrow", "meaning": "Zigzag with an arrow toward the person harmed; physical, emotional, or other interpersonal abuse." },
     { "id": "health_pattern", "category": "health", "name": "Health / Condition Marker", "shape": "quadrant_color_tag", "meaning": "Up to four color-coded medical or behavioral tags per individual." }
   ]
 }
