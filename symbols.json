@@ -1,0 +1,33 @@
+{
+  "standard": "McGoldrick-Gerson Genogram Conventions",
+  "version": "1.0.0",
+  "license": "MIT",
+  "reference_url": "https://genogrammaker.app/genogram-symbols",
+  "interactive_editor": "https://genogrammaker.app/",
+  "symbols": [
+    { "id": "male", "category": "person", "name": "Male", "shape": "square", "meaning": "Male family member; age sits inside shape, birth/death years below." },
+    { "id": "female", "category": "person", "name": "Female", "shape": "circle", "meaning": "Female family member; age sits inside shape, birth/death years below." },
+    { "id": "unknown_other", "category": "person", "name": "Unknown / Other", "shape": "diamond_or_question", "meaning": "Unknown sex or non-binary/other gender designation." },
+    { "id": "index_person", "category": "person", "name": "Index Person", "shape": "double_border", "meaning": "Primary client or focus individual of the family genogram." },
+    { "id": "deceased", "category": "person", "name": "Deceased", "shape": "cross_x", "meaning": "Diagonal X drawn across the shape with year of death recorded." },
+    { "id": "pregnancy", "category": "person", "name": "Pregnancy", "shape": "triangle", "meaning": "Current pregnancy attached to couple union line." },
+    { "id": "pregnancy_loss", "category": "person", "name": "Pregnancy Loss", "shape": "small_filled_circle_or_cross", "meaning": "Miscarriage, stillbirth, or pregnancy termination notation." },
+    { "id": "married", "category": "union", "name": "Married", "shape": "solid_bracket", "meaning": "Solid horizontal bracket connecting partners with marriage year." },
+    { "id": "living_together", "category": "union", "name": "Living Together / Cohabiting", "shape": "dashed_bracket", "meaning": "Dashed horizontal bracket for unmarried cohabiting partners." },
+    { "id": "engaged", "category": "union", "name": "Engaged", "shape": "dotted_bracket", "meaning": "Dotted or marked union bracket for engaged partners." },
+    { "id": "separated", "category": "union", "name": "Separated", "shape": "single_slash", "meaning": "Single diagonal slash through union line with year." },
+    { "id": "divorced", "category": "union", "name": "Divorced", "shape": "double_slash", "meaning": "Double diagonal slash through union line with divorce year." },
+    { "id": "biological_child", "category": "child", "name": "Biological Child", "shape": "solid_vertical", "meaning": "Solid vertical drop line ordered oldest (left) to youngest (right)." },
+    { "id": "adopted_child", "category": "child", "name": "Adopted Child", "shape": "dashed_vertical", "meaning": "Dashed vertical line connecting parents to adopted child." },
+    { "id": "foster_child", "category": "child", "name": "Foster / Kinship Child", "shape": "dotted_vertical", "meaning": "Dotted drop line marking foster or kinship care placement." },
+    { "id": "fraternal_twins", "category": "child", "name": "Fraternal Twins", "shape": "converging_v", "meaning": "Two angled lines converging at the parent union line." },
+    { "id": "identical_twins", "category": "child", "name": "Identical Twins", "shape": "barred_v", "meaning": "Converging V branches linked by a horizontal bar." },
+    { "id": "close", "category": "emotional", "name": "Close", "shape": "double_parallel_line", "meaning": "Strong, supportive emotional bond between two family members." },
+    { "id": "fused", "category": "emotional", "name": "Fused / Enmeshed", "shape": "triple_parallel_line", "meaning": "Over-involved or enmeshed emotional relationship." },
+    { "id": "distant", "category": "emotional", "name": "Distant", "shape": "dashed_emotional_line", "meaning": "Limited or emotionally distant contact." },
+    { "id": "conflict", "category": "emotional", "name": "Conflict / Hostile", "shape": "zigzag_line", "meaning": "Frequent arguments, tension, or hostile interactions." },
+    { "id": "cut_off", "category": "emotional", "name": "Cut Off / Estranged", "shape": "broken_bar_line", "meaning": "Estrangement or complete break in contact." },
+    { "id": "abuse", "category": "emotional", "name": "Abuse", "shape": "jagged_marked_line", "meaning": "Physical, emotional, or other interpersonal abuse marker." },
+    { "id": "health_pattern", "category": "health", "name": "Health / Condition Marker", "shape": "quadrant_color_tag", "meaning": "Up to four color-coded medical or behavioral tags per individual." }
+  ]
+}
